@@ -1,0 +1,31 @@
+{
+  "api": "record/getRecord",
+  "version": "v1",
+  "masked": true,
+  "schemas": {
+    "response": "schema/response.schema.json",
+    "json": "schema/content-json-v1.schema.json",
+    "jsonld": "schema/content-jsonld-v1.schema.json",
+    "markdown": "schema/content-markdown-v1.schema.json"
+  },
+  "examples": {
+    "json": {
+      "normal_response": "examples/json/success-normal.response.json",
+      "child_qrcode_edit_response": "examples/json/success-child-qrcode-edit.response.json",
+      "normal_payload": "examples/json/payload-normal.json",
+      "child_qrcode_edit_payload": "examples/json/payload-child-qrcode-edit.json"
+    },
+    "jsonld": {
+      "normal_response": "examples/jsonld/success-normal.response.json",
+      "child_qrcode_edit_response": "examples/jsonld/success-child-qrcode-edit.response.json",
+      "normal_payload": "examples/jsonld/payload-normal.json",
+      "child_qrcode_edit_payload": "examples/jsonld/payload-child-qrcode-edit.json"
+    },
+    "markdown": {
+      "normal_response": "examples/markdown/success-normal.response.json",
+      "child_qrcode_edit_response": "examples/markdown/success-child-qrcode-edit.response.json",
+      "normal_payload": "examples/markdown/payload-normal.md",
+      "child_qrcode_edit_payload": "examples/markdown/payload-child-qrcode-edit.md"
+    }
+  }
+}

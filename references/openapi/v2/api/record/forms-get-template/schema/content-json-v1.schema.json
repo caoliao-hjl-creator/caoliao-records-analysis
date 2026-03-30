@@ -1,0 +1,671 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content-json-v1.schema.json",
+  "title": "forms/getTemplate content schema (v1)",
+  "description": "`forms/getTemplate` 在 `data.data` 下返回的表单结构对象定义。",
+  "type": "object",
+  "required": [
+    "form",
+    "org",
+    "project",
+    "groups",
+    "audit_config",
+    "process_status_config",
+    "rules"
+  ],
+  "properties": {
+    "form": {
+      "$ref": "#/$defs/Form"
+    },
+    "org": {
+      "$ref": "#/$defs/IdObject"
+    },
+    "project": {
+      "$ref": "#/$defs/IdObject"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Group"
+      }
+    },
+    "audit_config": {
+      "$ref": "#/$defs/AuditConfig"
+    },
+    "process_status_config": {
+      "$ref": "#/$defs/ProcessStatusConfig"
+    },
+    "rules": {
+      "$ref": "#/$defs/Rules"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "IdObject": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Form": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "type",
+        "type_text",
+        "number",
+        "description",
+        "submit_button_title",
+        "created_at_iso",
+        "updated_at_iso"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            12,
+            13,
+            21,
+            22
+          ]
+        },
+        "type_text": {
+          "type": "string"
+        },
+        "number": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "submit_button_title": {
+          "type": "string"
+        },
+        "created_at_iso": {
+          "type": "string"
+        },
+        "updated_at_iso": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Group": {
+      "type": "object",
+      "required": [
+        "group_id",
+        "group_title",
+        "show_group_title",
+        "is_page_break_group",
+        "fields"
+      ],
+      "properties": {
+        "group_id": {
+          "type": "integer"
+        },
+        "group_title": {
+          "type": "string"
+        },
+        "show_group_title": {
+          "type": "boolean"
+        },
+        "is_page_break_group": {
+          "type": "boolean"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Field"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "Field": {
+      "type": "object",
+      "required": [
+        "field_id",
+        "field_title",
+        "field_desc",
+        "field_type",
+        "field_short_name",
+        "group_id",
+        "settings"
+      ],
+      "properties": {
+        "field_id": {
+          "type": "integer"
+        },
+        "field_title": {
+          "type": "string"
+        },
+        "field_desc": {
+          "type": "string"
+        },
+        "field_type": {
+          "type": "string",
+          "description": "字段类型。固定类型使用枚举；OCR 类字段统一匹配 `ocr_*`。",
+          "anyOf": [
+            {
+              "enum": [
+                "name",
+                "tel",
+                "recorder",
+                "identity",
+                "job_number",
+                "sex",
+                "radio",
+                "checkbox",
+                "text",
+                "textarea",
+                "number",
+                "date",
+                "time",
+                "checklist",
+                "matrix",
+                "dynamic_matrix",
+                "chained_selects",
+                "address",
+                "owner_address",
+                "customer_name",
+                "customer_mobile",
+                "customer_number",
+                "carnumber",
+                "signature",
+                "image",
+                "audio",
+                "video",
+                "file",
+                "description"
+              ]
+            },
+            {
+              "pattern": "^ocr_"
+            }
+          ]
+        },
+        "field_short_name": {
+          "type": "string"
+        },
+        "group_id": {
+          "type": "integer"
+        },
+        "settings": {
+          "$ref": "#/$defs/FieldSettings"
+        }
+      },
+      "additionalProperties": false
+    },
+    "FieldSettings": {
+      "type": "object",
+      "required": [
+        "is_required",
+        "is_hidden",
+        "is_result",
+        "is_masked",
+        "is_unique",
+        "is_highlight"
+      ],
+      "properties": {
+        "is_required": {
+          "type": "boolean"
+        },
+        "is_hidden": {
+          "type": "boolean"
+        },
+        "is_result": {
+          "type": "boolean"
+        },
+        "is_masked": {
+          "type": "boolean"
+        },
+        "is_unique": {
+          "type": "boolean"
+        },
+        "is_highlight": {
+          "type": "boolean"
+        },
+        "format": {
+          "type": "string"
+        },
+        "default_to_current": {
+          "type": "boolean"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "unit_enabled": {
+          "type": "boolean"
+        },
+        "range": {
+          "$ref": "#/$defs/NumberRange"
+        },
+        "allow_negative": {
+          "type": "boolean"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OptionItem"
+          }
+        },
+        "is_allow_entry_desc": {
+          "type": "boolean"
+        },
+        "checklist_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ChecklistItem"
+          }
+        },
+        "checklist_result_options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ChecklistResultOption"
+          }
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MatrixColumn"
+          }
+        },
+        "chained_options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ChainedOption"
+          }
+        },
+        "ocr_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OcrItem"
+          }
+        },
+        "description_html": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "NumberRange": {
+      "type": "object",
+      "required": [
+        "minimum",
+        "maximum"
+      ],
+      "properties": {
+        "minimum": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "maximum": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "OptionItem": {
+      "type": "object",
+      "required": [
+        "option_text",
+        "is_custom"
+      ],
+      "properties": {
+        "option_id": {
+          "type": "integer"
+        },
+        "option_uuid": {
+          "type": "string"
+        },
+        "option_text": {
+          "type": "string"
+        },
+        "is_custom": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "option_id"
+          ]
+        },
+        {
+          "required": [
+            "option_uuid"
+          ]
+        }
+      ]
+    },
+    "ChecklistItem": {
+      "type": "object",
+      "required": [
+        "item_id",
+        "item_title"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "integer"
+        },
+        "item_title": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ChecklistResultOption": {
+      "type": "object",
+      "required": [
+        "option_id",
+        "option_value",
+        "option_text"
+      ],
+      "properties": {
+        "option_id": {
+          "type": "integer"
+        },
+        "option_value": {
+          "type": "string"
+        },
+        "option_text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "MatrixColumn": {
+      "type": "object",
+      "required": [
+        "column_id",
+        "column_title",
+        "column_type"
+      ],
+      "properties": {
+        "column_id": {
+          "type": "integer"
+        },
+        "column_title": {
+          "type": "string"
+        },
+        "column_type": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OptionItem"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ChainedOption": {
+      "type": "object",
+      "required": [
+        "option_id",
+        "option_text",
+        "level",
+        "children"
+      ],
+      "properties": {
+        "option_id": {
+          "type": "integer"
+        },
+        "option_text": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ChainedOption"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "OcrItem": {
+      "type": "object",
+      "required": [
+        "item_id",
+        "item_title",
+        "unit",
+        "unit_enabled"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "integer"
+        },
+        "item_title": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "unit_enabled": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "AuditConfig": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "stages"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AuditStage"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "AuditStage": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "level"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "title": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProcessStatusConfig": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "options"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ProcessStatusOption"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProcessStatusOption": {
+      "type": "object",
+      "required": [
+        "text",
+        "color"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Rules": {
+      "type": "object",
+      "required": [
+        "time_limit_record",
+        "tpl_limit_record",
+        "owner_tpl_limit_record"
+      ],
+      "properties": {
+        "time_limit_record": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TimeLimitItem"
+          }
+        },
+        "tpl_limit_record": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "type": "object"
+              },
+              "then": {
+                "$ref": "#/$defs/RecordLimit"
+              }
+            }
+          ]
+        },
+        "owner_tpl_limit_record": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "type": "object"
+              },
+              "then": {
+                "$ref": "#/$defs/RecordLimit"
+              }
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "TimeLimitItem": {
+      "type": "object",
+      "required": [
+        "start_time",
+        "end_time",
+        "time_limit_type"
+      ],
+      "properties": {
+        "start_time": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "end_time": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "time_limit_type": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "RecordLimit": {
+      "type": "object",
+      "required": [
+        "limit_type",
+        "custom_type",
+        "custom_limit",
+        "custom_type_limit"
+      ],
+      "properties": {
+        "limit_type": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "custom_type": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "custom_limit": {
+          "type": "integer"
+        },
+        "custom_type_limit": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

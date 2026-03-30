@@ -1,0 +1,703 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "format": "json-ld",
+    "version": "v1",
+    "content_type": "application/ld+json; charset=utf-8",
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "identifier": "record-demo-001",
+      "alternateName": "REC-001",
+      "name": "设备巡检示例-REC-001",
+      "url": "https://example.com/records/record-demo-001",
+      "dateCreated": "2026-03-09 19:42:19(UTC+08:00)",
+      "description": "扫一扫填写",
+      "author": {
+        "@type": "Person",
+        "name": "张**",
+        "identifier": "30001"
+      },
+      "sourceOrganization": {
+        "@type": "Organization",
+        "name": "示例企业",
+        "identifier": "60001",
+        "logo": "https://example.com/assets/logo-demo.png"
+      },
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "name": "设备巡检示例",
+        "identifier": "70001",
+        "description": "普通表单"
+      },
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "示例点位A",
+        "identifier": "50001",
+        "url": "https://example.com/qrcodes/qrcode-demo-001",
+        "description": "普通二维码",
+        "category_id": 50020
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "分区",
+          "value": "示例园区",
+          "alternateName": "P001"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "处理进度",
+          "value": "处理中"
+        }
+      ],
+      "review": {
+        "@type": "Review",
+        "name": "厂长审批 - 审核通过",
+        "reviewBody": "审核通过",
+        "author": {
+          "@type": "Person",
+          "name": "张**"
+        },
+        "current_stage_id": 20242
+      },
+      "potentialAction": [
+        {
+          "@type": "Action",
+          "name": "检查状态",
+          "description": "正常 -> 正常"
+        },
+        {
+          "@type": "Action",
+          "name": "巡逻结果",
+          "description": "正常 -> 异常"
+        }
+      ],
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "组件数据",
+        "numberOfItems": 34,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人姓名",
+              "value": "黄**"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人手机号",
+              "value": "136****9379"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人微信名",
+              "value": "黄**"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人身份证号",
+              "value": "3604************17"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人工号",
+              "value": "NO-1001"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检人性别",
+              "value": "男"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检内容",
+              "value": "灭火器"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检描述",
+              "value": "看看园区的灭火器是不是正常运行"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "QuantitativeValue",
+              "name": "当前温度",
+              "value": 30.6,
+              "unitText": "摄氏度"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "QuantitativeValue",
+              "name": "巡检次数",
+              "value": 96
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "ItemList",
+              "name": "灭火器检查",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "压力正常",
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "压力正常",
+                    "value": "正常",
+                    "description": "压力表显示正常",
+                    "image": {
+                      "@type": "ImageObject",
+                      "contentUrl": "https://example.com/assets/image-demo-010.jpg",
+                      "width": 640,
+                      "height": 854,
+                      "uploadDate": "2026-02-27 10:31:31(UTC+08:00)"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "外观完好",
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "外观完好",
+                    "value": "异常",
+                    "description": "生锈了，可能有隐患",
+                    "image": {
+                      "@type": "ImageObject",
+                      "contentUrl": "https://example.com/assets/image-demo-011.jpg",
+                      "width": 640,
+                      "height": 854,
+                      "uploadDate": "2026-02-27 10:31:56(UTC+08:00)"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "配件齐全",
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "配件齐全",
+                    "value": "需要关注",
+                    "description": "很多东西放的很乱"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "有效期内",
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "有效期内",
+                    "value": "正常"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "name": "放置位置正确",
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "放置位置正确",
+                    "value": "正常"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "同行人信息",
+              "value": [
+                {
+                  "@type": "PropertyValue",
+                  "name": "姓名",
+                  "value": "张*"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "手机号",
+                  "value": "134****3002"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "性别",
+                  "value": "女"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "身份证",
+                  "value": "3604************17"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "年龄",
+                  "value": "18"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "ItemList",
+              "name": "检查具体内容项",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "item": [
+                    {
+                      "@type": "PropertyValue",
+                      "name": "物品名称",
+                      "value": "电源适配器"
+                    },
+                    {
+                      "@type": "PropertyValue",
+                      "name": "物品厂家地址",
+                      "value": "天津市天津市滨海新区大港街道一号路交口县"
+                    },
+                    {
+                      "@type": "PropertyValue",
+                      "name": "生成日期",
+                      "value": "2026年02月27日"
+                    }
+                  ]
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "item": [
+                    {
+                      "@type": "PropertyValue",
+                      "name": "物品名称",
+                      "value": "办公桌"
+                    },
+                    {
+                      "@type": "PropertyValue",
+                      "name": "物品厂家地址",
+                      "value": "山西省大同市南郊区马军营乡黄家村"
+                    },
+                    {
+                      "@type": "PropertyValue",
+                      "name": "生成日期",
+                      "value": "2026年02月02日"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检日期",
+              "value": "2026年02月27日 10时30分"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "巡检时间",
+              "value": "2026-02-27 10:30"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "设备情况",
+              "value": "正常"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "环境情况",
+              "value": "其他[不是很干净]"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "消耗工具",
+              "value": "螺丝刀，扳手，润滑油，其他[矿泉水瓶]"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "负责人姓名",
+              "value": "黄**"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "负责人手机号",
+              "value": "136****9379"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "item": {
+              "@type": "Place",
+              "name": "设备定位",
+              "address": "示例省示例市示例区示例路100号",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 30.123456,
+                "longitude": 120.123456
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "item": {
+              "@type": "PostalAddress",
+              "name": "安装地址",
+              "addressRegion": "示例省",
+              "addressLocality": "示例市",
+              "addressCountry": "示例区",
+              "streetAddress": "示例街道示例路100号",
+              "description": "示例省示例市示例区示例镇示例地点"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "运输车辆车牌",
+              "value": "浙B9X8L5"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://example.com/assets/image-demo-012.jpg",
+              "width": 1000,
+              "height": 558,
+              "contentSize": "5915",
+              "uploadDate": "2026-02-27 10:38:02(UTC+08:00)",
+              "name": "负责人手写签名"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "培训学校",
+              "value": "浙江省/杭州市/下城区/学校1"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "补充图片",
+              "value": [
+                {
+                  "@type": "ImageObject",
+                  "contentUrl": "https://example.com/assets/image-demo-013.jpg",
+                  "width": 1080,
+                  "height": 1920,
+                  "contentSize": "298958",
+                  "uploadDate": "2026-02-27 10:35:10(UTC+08:00)"
+                },
+                {
+                  "@type": "ImageObject",
+                  "contentUrl": "https://example.com/assets/image-demo-014.jpg",
+                  "width": 1080,
+                  "height": 1920,
+                  "contentSize": "311779",
+                  "uploadDate": "2026-02-27 10:35:10(UTC+08:00)"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "item": {
+              "@type": "AudioObject",
+              "contentUrl": "https://example.com/assets/audio-demo-004.mp3",
+              "duration": "PT4.48S",
+              "uploadDate": "2026-02-27 10:35:19(UTC+08:00)",
+              "name": "补充录音"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "补充文件",
+              "value": [
+                {
+                  "@type": "DigitalDocument",
+                  "contentUrl": "https://example.com/assets/file-demo-004.pdf",
+                  "name": "第七单元练练吧.pdf",
+                  "contentSize": "2179410",
+                  "uploadDate": "2026-02-27 10:35:32(UTC+08:00)"
+                },
+                {
+                  "@type": "DigitalDocument",
+                  "contentUrl": "https://example.com/assets/file-demo-005.docx",
+                  "name": "1月23日.docx",
+                  "contentSize": "435177",
+                  "uploadDate": "2026-02-27 10:35:41(UTC+08:00)"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "item": {
+              "@type": "VideoObject",
+              "contentUrl": "https://example.com/assets/video-demo-004.mp4",
+              "duration": "PT6S",
+              "contentSize": "418619",
+              "uploadDate": "2026-02-27 10:35:56(UTC+08:00)",
+              "name": "补充视频"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "填表时请注意以下说明",
+              "value": "设备巡检示例旨在通过定期、标准化的外观、功能及性能检查，及时发现并消除安全隐患，确保设备高效安全运行。巡检应严格遵循计划，采用视觉、听觉、触觉及辅助工具（如测温仪）对关键部件进行“五感”检查，并对运行参数（如压力、振动）做真实记录，发现异常及时上报。﻿"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "卖家身份证信息",
+              "value": [
+                {
+                  "@type": "PropertyValue",
+                  "name": "身份证号",
+                  "value": "4403************27"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "姓名",
+                  "value": "黄**"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "性别",
+                  "value": "女"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "民族",
+                  "value": "汉"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "出生日期",
+                  "value": "2018年05月18日"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "地址",
+                  "value": "示例省示例市示例区示例街道示例小区1号"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "营业执照信息",
+              "value": [
+                {
+                  "@type": "PropertyValue",
+                  "name": "统一社会信用代码",
+                  "value": "92371725MAELLWBE8H"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "企业名称",
+                  "value": "郓城县森兰服装厂(个体工商户)"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "类型",
+                  "value": "个体工商户"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "营业场所/住所",
+                  "value": "示例省示例市示例区示例街道66号"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "法人/负责人",
+                  "value": "钱**"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "经营范围",
+                  "value": "一般项目:服装制造:服装服饰批发:服装服饰零售。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "注册资本",
+                  "value": "99999"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "营业期限",
+                  "value": "2018"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "统一社会信用代码",
+                  "value": "92371725MAELLWBE8H"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "格式化营业期限起始日期",
+                  "value": "2025年05月29日"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "格式化营业期限终止日期",
+                  "value": "2026年02月27日"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "组成形式",
+                  "value": "个人经营"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "发照日期",
+                  "value": "2025年05月29日"
+                },
+                {
+                  "@type": "PropertyValue",
+                  "name": "证照标题",
+                  "value": "营业执照"
+                }
+              ],
+              "image": {
+                "@type": "ImageObject",
+                "contentUrl": "https://example.com/assets/image-demo-015.jpg",
+                "width": 1080,
+                "height": 1920,
+                "uploadDate": "2026-02-27 10:37:03(UTC+08:00)"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "电表读数",
+              "value": [
+                {
+                  "@type": "PropertyValue",
+                  "name": "度数",
+                  "value": "6690.8",
+                  "unitText": "度"
+                }
+              ],
+              "image": {
+                "@type": "ImageObject",
+                "contentUrl": "https://example.com/assets/image-demo-016.jpg",
+                "width": 1080,
+                "height": 1920,
+                "uploadDate": "2026-02-27 10:37:40(UTC+08:00)"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "item": {
+              "@type": "PropertyValue",
+              "name": "产品编号",
+              "value": "PRD-0001"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

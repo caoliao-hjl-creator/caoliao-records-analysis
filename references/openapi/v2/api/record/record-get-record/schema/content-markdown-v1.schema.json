@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content-markdown-v1.schema.json",
+  "title": "record/getRecord content schema (format=markdown, v1)",
+  "description": "`record/getRecord` 在 `format=markdown` 时 `data.data` 的结构定义。返回值为完整 Markdown 文本。",
+  "type": "string"
+}

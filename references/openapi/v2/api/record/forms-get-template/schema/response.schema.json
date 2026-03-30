@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "response.schema.json",
+  "title": "forms/getTemplate response schema",
+  "description": "`forms/getTemplate` 的完整响应结构，包含成功响应与错误响应。",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/SuccessResponse"
+    },
+    {
+      "$ref": "#/$defs/ErrorResponse"
+    }
+  ],
+  "$defs": {
+    "SuccessResponse": {
+      "type": "object",
+      "required": [
+        "code",
+        "message",
+        "data"
+      ],
+      "properties": {
+        "code": {
+          "type": "integer",
+          "const": 0
+        },
+        "message": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "required": [
+            "version",
+            "data"
+          ],
+          "properties": {
+            "version": {
+              "type": "string",
+              "const": "v1"
+            },
+            "data": {
+              "$ref": "content-json-v1.schema.json"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "ErrorResponse": {
+      "type": "object",
+      "required": [
+        "code",
+        "error_code",
+        "message",
+        "message_detail"
+      ],
+      "properties": {
+        "code": {
+          "type": "integer"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        },
+        "message_detail": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

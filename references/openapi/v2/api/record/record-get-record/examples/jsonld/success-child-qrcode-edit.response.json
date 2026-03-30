@@ -1,0 +1,283 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "format": "json-ld",
+    "version": "v1",
+    "content_type": "application/ld+json; charset=utf-8",
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "identifier": "record-demo-002",
+      "alternateName": "REC-002",
+      "name": "子码编辑记录示例-REC-002",
+      "url": "https://example.com/records/record-demo-002",
+      "dateCreated": "2026-02-28 13:27:48(UTC+08:00)",
+      "description": "扫一扫填写",
+      "author": {
+        "@type": "Person",
+        "name": "张**",
+        "identifier": "30001"
+      },
+      "sourceOrganization": {
+        "@type": "Organization",
+        "name": "示例企业",
+        "identifier": "60001",
+        "logo": "https://example.com/assets/logo-demo.png"
+      },
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "name": "子码编辑记录示例",
+        "identifier": "70002",
+        "description": "子码编辑记录系统表单"
+      },
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "示例子码A",
+        "identifier": "50002",
+        "url": "https://example.com/qrcodes/qrcode-demo-002",
+        "description": "批量模板子码",
+        "category_id": 50021
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "分区",
+          "value": "示例园区",
+          "alternateName": "P001"
+        }
+      ],
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "组件数据",
+        "numberOfItems": 2,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "ItemList",
+              "name": "修改内容",
+              "numberOfItems": 11,
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "编号",
+                    "value": "NO-1001 → SUB-1001"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "设备描述",
+                    "value": "标准的灭火器 → 标准的灭火器，都是好的"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "数量",
+                    "value": "10 → 100"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "生产日期",
+                    "value": "2026-02-28 → 2026-05-28 00:00"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "当前状态",
+                    "value": "正常 → 异常"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "包含附件",
+                    "value": "喷嘴,水管,其他(螺丝) → 喷嘴,其他(老虎钳)"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "设备定位",
+                    "value": "示例地点A → 示例地点B"
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "现场照片",
+                    "value": [
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改前",
+                        "value": [
+                          {
+                            "@type": "ImageObject",
+                            "contentUrl": "https://example.com/assets/image-demo-018.jpg",
+                            "width": 1080,
+                            "height": 1851,
+                            "contentSize": "141122"
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改后",
+                        "value": [
+                          {
+                            "@type": "ImageObject",
+                            "contentUrl": "https://example.com/assets/image-demo-019.jpg",
+                            "width": 640,
+                            "height": 854,
+                            "contentSize": "57778"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 9,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "说明文件",
+                    "value": [
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改前",
+                        "value": [
+                          {
+                            "@type": "DigitalDocument",
+                            "contentUrl": "https://example.com/assets/file-demo-006.xlsx",
+                            "name": "办公室巡查_D542_二维码统计.xlsx",
+                            "contentSize": "5280"
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改后",
+                        "value": [
+                          {
+                            "@type": "DigitalDocument",
+                            "contentUrl": "https://example.com/assets/file-demo-007.pdf",
+                            "name": "第七单元练练吧.pdf",
+                            "contentSize": "2179410"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "操作指南",
+                    "value": [
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改前",
+                        "value": [
+                          {
+                            "@type": "AudioObject",
+                            "contentUrl": "https://example.com/assets/audio-demo-005.mp3",
+                            "duration": "PT4M51.96S"
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改后",
+                        "value": [
+                          {
+                            "@type": "AudioObject",
+                            "contentUrl": "https://example.com/assets/audio-demo-006.mp3",
+                            "duration": "PT4.04S"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 11,
+                  "item": {
+                    "@type": "PropertyValue",
+                    "name": "操作视频",
+                    "value": [
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改前",
+                        "value": [
+                          {
+                            "@type": "VideoObject",
+                            "contentUrl": "https://example.com/assets/video-demo-005.mp4",
+                            "duration": "PT5.44S",
+                            "contentSize": "224532"
+                          }
+                        ]
+                      },
+                      {
+                        "@type": "PropertyValue",
+                        "name": "修改后",
+                        "value": [
+                          {
+                            "@type": "VideoObject",
+                            "contentUrl": "https://example.com/assets/video-demo-006.mp4",
+                            "duration": "PT3S",
+                            "contentSize": "217204"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Place",
+              "name": "操作地点",
+              "address": "示例省示例市示例区示例路100号",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 30.123456,
+                "longitude": 120.123456
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

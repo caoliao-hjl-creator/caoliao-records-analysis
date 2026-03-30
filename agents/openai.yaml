@@ -1,0 +1,4 @@
+interface:
+  display_name: "草料二维码企业动态档案分析"
+  short_description: "Analyze Caoliao enterprise records: trends, anomalies, field stats"
+  default_prompt: "Use $caoliao-records-analysis to analyze the recent records for my form"

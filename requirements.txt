@@ -1,0 +1,4 @@
+# Optional but recommended YAML parser.
+# The scripts can fall back to a built-in parser if PyYAML is unavailable,
+# but installing it provides better compatibility with YAML syntax.
+PyYAML>=6.0

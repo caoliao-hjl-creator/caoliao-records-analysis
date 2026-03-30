@@ -1,0 +1,30 @@
+api:
+  base_url: "https://open.cli.im"
+  api_key: "YOUR_API_KEY"
+  timeout_seconds: 30
+
+qr:
+  decode_url: "https://api.2dcode.biz/v1/read-qr-code"
+
+defaults:
+  # Omit time_range_days to sync the full available history by default.
+  # Set it in your local config only if you explicitly want a bounded default window.
+  page_size: 50
+  max_pages_per_sync: 100
+  format_batch: "json"
+  format_deep_read: "markdown"
+
+storage:
+  snapshots_dir: "../.runtime/snapshots"
+  sqlite_path: "../.runtime/snapshots/normalized/records.sqlite"
+  raw_dir: "../.runtime/snapshots/raw"
+  manifests_dir: "../.runtime/snapshots/manifests"
+  context_dir: "../.runtime/snapshots/contexts"
+  export_dir: "../.runtime/snapshots/exports"
+  templates_dir: "../.runtime/snapshots/templates"
+  logs_dir: "../.runtime/logs"
+
+analysis:
+  prefer_snapshot: true
+  sample_size: 12
+  deep_read_limit: 5

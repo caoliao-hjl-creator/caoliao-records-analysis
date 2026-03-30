@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "response.schema.json",
+  "title": "record/getRecord response schema",
+  "description": "`record/getRecord` 的完整响应结构，包含成功响应（json/json-ld/markdown）和错误响应。",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/SuccessJson"
+    },
+    {
+      "$ref": "#/$defs/SuccessJsonLd"
+    },
+    {
+      "$ref": "#/$defs/SuccessMarkdown"
+    },
+    {
+      "$ref": "#/$defs/ErrorResponse"
+    }
+  ],
+  "$defs": {
+    "SuccessBase": {
+      "type": "object",
+      "required": [
+        "code",
+        "message",
+        "data"
+      ],
+      "properties": {
+        "code": {
+          "type": "integer",
+          "const": 0
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SuccessJson": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/SuccessBase"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "type": "object",
+              "required": [
+                "format",
+                "version",
+                "content_type",
+                "data"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "json"
+                },
+                "version": {
+                  "type": "string",
+                  "const": "v1"
+                },
+                "content_type": {
+                  "type": "string",
+                  "const": "application/json; charset=utf-8"
+                },
+                "data": {
+                  "$ref": "content-json-v1.schema.json"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "SuccessJsonLd": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/SuccessBase"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "type": "object",
+              "required": [
+                "format",
+                "version",
+                "content_type",
+                "data"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "json-ld"
+                },
+                "version": {
+                  "type": "string",
+                  "const": "v1"
+                },
+                "content_type": {
+                  "type": "string",
+                  "const": "application/ld+json; charset=utf-8"
+                },
+                "data": {
+                  "$ref": "content-jsonld-v1.schema.json"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "SuccessMarkdown": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/SuccessBase"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "data": {
+              "type": "object",
+              "required": [
+                "format",
+                "version",
+                "content_type",
+                "data"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "const": "markdown"
+                },
+                "version": {
+                  "type": "string",
+                  "const": "v1"
+                },
+                "content_type": {
+                  "type": "string",
+                  "const": "text/markdown; charset=utf-8"
+                },
+                "data": {
+                  "$ref": "content-markdown-v1.schema.json"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "ErrorResponse": {
+      "type": "object",
+      "required": [
+        "code",
+        "error_code",
+        "message",
+        "message_detail"
+      ],
+      "properties": {
+        "code": {
+          "type": "integer"
+        },
+        "error_code": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        },
+        "message_detail": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

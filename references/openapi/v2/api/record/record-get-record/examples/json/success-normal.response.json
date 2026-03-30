@@ -1,0 +1,1178 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "format": "json",
+    "version": "v1",
+    "content_type": "application/json; charset=utf-8",
+    "data": {
+      "recorder": {
+        "auth_id": 20001,
+        "user_id": 30001,
+        "name": "张**"
+      },
+      "tpl_groups": [
+        {
+          "group_id": 71399639089153,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089153,
+              "field_title": "巡检人姓名",
+              "field_desc": "",
+              "field_type": "name",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": "黄**",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089154,
+              "field_title": "巡检人手机号",
+              "field_desc": "",
+              "field_type": "tel",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": "136****9379",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089155,
+              "field_title": "巡检人微信名",
+              "field_desc": "",
+              "field_type": "recorder",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": "黄**",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089156,
+              "field_title": "巡检人身份证号",
+              "field_desc": "",
+              "field_type": "identity",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": "3604**********5517",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089157,
+              "field_title": "巡检人工号",
+              "field_desc": "",
+              "field_type": "job_number",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": "NO-1001",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089158,
+              "field_title": "巡检人性别",
+              "field_desc": "",
+              "field_type": "sex",
+              "field_short_name": "",
+              "group_id": 71399639089153,
+              "field_value": {
+                "option_text": "男",
+                "option_id": 71399639089192
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089154,
+          "group_title": "巡检人基本信息",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        },
+        {
+          "group_id": 72331175133185,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089159,
+              "field_title": "巡检内容",
+              "field_desc": "",
+              "field_type": "text",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": "灭火器",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089160,
+              "field_title": "巡检描述",
+              "field_desc": "",
+              "field_type": "textarea",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": "灭火器正常摆放",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089161,
+              "field_title": "当前温度",
+              "field_desc": "",
+              "field_type": "number",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "value": 30.6,
+                "unit": "摄氏度",
+                "unit_enabled": true
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089162,
+              "field_title": "巡检次数",
+              "field_desc": "",
+              "field_type": "number",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "value": 96,
+                "unit": "",
+                "unit_enabled": false
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089163,
+              "field_title": "灭火器检查",
+              "field_desc": "",
+              "field_type": "checklist",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": [
+                {
+                  "item_id": 71399639089266,
+                  "item_title": "压力正常",
+                  "value": {
+                    "option_id": 71399639089271,
+                    "option_value": "1",
+                    "option_text": "正常",
+                    "description": "",
+                    "images": []
+                  }
+                },
+                {
+                  "item_id": 71399639089267,
+                  "item_title": "外观完好",
+                  "value": {
+                    "option_id": 71399639089272,
+                    "option_value": "2",
+                    "option_text": "异常",
+                    "description": "生锈了，需要注意",
+                    "images": [
+                      {
+                        "url": "https://example.com/assets/image-demo-001.jpg",
+                        "width": 1080,
+                        "size": 302744,
+                        "height": 1920,
+                        "upload_time_iso": "2026-03-09 15:57:04(UTC+08:00)"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "item_id": 71399639089268,
+                  "item_title": "配件齐全",
+                  "value": {
+                    "option_id": 71399639089273,
+                    "option_value": "3",
+                    "option_text": "需要关注",
+                    "description": "不多不少刚刚好",
+                    "images": []
+                  }
+                },
+                {
+                  "item_id": 71399639089269,
+                  "item_title": "有效期内",
+                  "value": {
+                    "option_id": 71399639089271,
+                    "option_value": "1",
+                    "option_text": "正常",
+                    "description": "",
+                    "images": []
+                  }
+                },
+                {
+                  "item_id": 71399639089270,
+                  "item_title": "放置位置正确",
+                  "value": {
+                    "option_id": 71399639089271,
+                    "option_value": "1",
+                    "option_text": "正常",
+                    "description": "",
+                    "images": []
+                  }
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089164,
+              "field_title": "同行人信息",
+              "field_desc": "",
+              "field_type": "matrix",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "columns": [
+                  {
+                    "column_id": 71399639089283,
+                    "column_title": "姓名",
+                    "column_type": "text",
+                    "value": {
+                      "text": "张**",
+                      "option_uuid": null
+                    }
+                  },
+                  {
+                    "column_id": 71399639089284,
+                    "column_title": "手机号",
+                    "column_type": "text",
+                    "value": {
+                      "text": "136****9379",
+                      "option_uuid": null
+                    }
+                  },
+                  {
+                    "column_id": 71399639089285,
+                    "column_title": "性别",
+                    "column_type": "sex",
+                    "value": {
+                      "text": "男",
+                      "option_uuid": "25587b8b-485d-4038-a5ab-9bcd7c4af880"
+                    }
+                  },
+                  {
+                    "column_id": 71399639089286,
+                    "column_title": "身份证",
+                    "column_type": "identity",
+                    "value": {
+                      "text": "3604**********5517",
+                      "option_uuid": null
+                    }
+                  },
+                  {
+                    "column_id": 71399639089287,
+                    "column_title": "年龄",
+                    "column_type": "text",
+                    "value": {
+                      "text": "66",
+                      "option_uuid": null
+                    }
+                  },
+                  {
+                    "column_id": 72326603341946,
+                    "column_title": "婚姻状况",
+                    "column_type": "radio",
+                    "value": {
+                      "text": "已婚",
+                      "option_uuid": "33ac08a2-4d8e-4b9b-885f-378fbb3535dc"
+                    }
+                  }
+                ]
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089165,
+              "field_title": "检查具体内容项",
+              "field_desc": "",
+              "field_type": "dynamic_matrix",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "rows": [
+                  {
+                    "columns": [
+                      {
+                        "column_id": 71399639089294,
+                        "column_type": "text",
+                        "column_title": "物品名称",
+                        "value": {
+                          "text": "螺丝",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 71399639089295,
+                        "column_type": "owner_address",
+                        "column_title": "物品厂家地址",
+                        "value": {
+                          "text": "示例省示例市示例区示例街道",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 71399639089296,
+                        "column_type": "date",
+                        "column_title": "生成日期",
+                        "value": {
+                          "text": "2026年03月12日",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 72326603341957,
+                        "column_type": "radio",
+                        "column_title": "单位",
+                        "value": {
+                          "text": "箱",
+                          "option_uuid": "b145e3df-9bef-4690-afe9-f0bae872b5ad"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "columns": [
+                      {
+                        "column_id": 71399639089294,
+                        "column_type": "text",
+                        "column_title": "物品名称",
+                        "value": {
+                          "text": "扳手",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 71399639089295,
+                        "column_type": "owner_address",
+                        "column_title": "物品厂家地址",
+                        "value": {
+                          "text": "示例省示例市示例区示例街道",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 71399639089296,
+                        "column_type": "date",
+                        "column_title": "生成日期",
+                        "value": {
+                          "text": "2026年03月27日",
+                          "option_uuid": null
+                        }
+                      },
+                      {
+                        "column_id": 72326603341957,
+                        "column_type": "radio",
+                        "column_title": "单位",
+                        "value": {
+                          "text": "其他[枚]",
+                          "option_uuid": "87936ac7-fb80-472f-ad4b-1c5ff6a71b8b"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089166,
+              "field_title": "巡检日期",
+              "field_desc": "",
+              "field_type": "date",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": "2026年03月09日 17时24分",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089167,
+              "field_title": "巡检时间",
+              "field_desc": "",
+              "field_type": "time",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": "2026-03-09 17:24",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 72331175133185,
+              "field_title": "是否需要报销",
+              "field_desc": "",
+              "field_type": "radio",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "option_text": "不需要",
+                "option_id": 72331175133357
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089168,
+              "field_title": "设备情况",
+              "field_desc": "",
+              "field_type": "radio",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "option_text": "其他[一点小问题]",
+                "option_id": 71399639089337
+              },
+              "options": {
+                "is_result": true,
+                "is_highlight": true,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089169,
+              "field_title": "环境情况",
+              "field_desc": "",
+              "field_type": "radio",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "option_text": "正常",
+                "option_id": 71399639089348
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089170,
+              "field_title": "消耗工具",
+              "field_desc": "",
+              "field_type": "checkbox",
+              "field_short_name": "",
+              "group_id": 72331175133185,
+              "field_value": {
+                "values": [
+                  {
+                    "option_id": 71399639089361,
+                    "option_text": "螺丝刀"
+                  },
+                  {
+                    "option_id": 71399639089362,
+                    "option_text": "扳手"
+                  },
+                  {
+                    "option_id": 71399639089363,
+                    "option_text": "万用表"
+                  },
+                  {
+                    "option_id": 71399639089369,
+                    "option_text": "其他[电线杆子]"
+                  }
+                ]
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089156,
+          "group_title": "巡检内容",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        },
+        {
+          "group_id": 72331175133186,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089171,
+              "field_title": "负责人姓名",
+              "field_desc": "",
+              "field_type": "customer_name",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": "黄**",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089172,
+              "field_title": "负责人手机号",
+              "field_desc": "",
+              "field_type": "customer_mobile",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": "136****9379",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089173,
+              "field_title": "设备定位",
+              "field_desc": "",
+              "field_type": "address",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": {
+                "address": "示例省示例市示例区示例路100号",
+                "lat": 30.123456,
+                "lng": 120.123456
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089174,
+              "field_title": "安装地址",
+              "field_desc": "",
+              "field_type": "owner_address",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": {
+                "province": "示例省",
+                "city": "示例市",
+                "district": "示例区",
+                "street": "示例街道",
+                "detail": "示例路100号",
+                "full_address": "示例省示例市示例区示例街道示例路100号"
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089175,
+              "field_title": "运输车辆车牌",
+              "field_desc": "",
+              "field_type": "carnumber",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": "京A1***5",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089176,
+              "field_title": "负责人手写签名",
+              "field_desc": "",
+              "field_type": "signature",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": [
+                {
+                  "url": "https://example.com/assets/image-demo-002.png",
+                  "size": 7420,
+                  "width": 1000,
+                  "height": 558,
+                  "upload_time_iso": "2026-03-09 17:29:25(UTC+08:00)"
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089177,
+              "field_title": "培训学校",
+              "field_desc": "",
+              "field_type": "chained_selects",
+              "field_short_name": "",
+              "group_id": 72331175133186,
+              "field_value": {
+                "values": [
+                  {
+                    "option_id": 71399639089433,
+                    "option_text": "浙江省",
+                    "level": 1
+                  },
+                  {
+                    "option_id": 71399639089443,
+                    "option_text": "杭州市",
+                    "level": 2
+                  },
+                  {
+                    "option_id": 71399639089447,
+                    "option_text": "下城区",
+                    "level": 3
+                  },
+                  {
+                    "option_id": 71399639089448,
+                    "option_text": "学校1",
+                    "level": 4
+                  }
+                ]
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089158,
+          "group_title": "负责人信息",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        },
+        {
+          "group_id": 72331175133187,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089178,
+              "field_title": "补充图片",
+              "field_desc": "",
+              "field_type": "image",
+              "field_short_name": "",
+              "group_id": 72331175133187,
+              "field_value": [
+                {
+                  "url": "https://example.com/assets/image-demo-003.jpg",
+                  "size": 310258,
+                  "width": 1080,
+                  "height": 1920,
+                  "upload_time_iso": "2026-03-09 17:27:07(UTC+08:00)"
+                },
+                {
+                  "url": "https://example.com/assets/image-demo-004.jpg",
+                  "size": 211310,
+                  "width": 1080,
+                  "height": 1920,
+                  "upload_time_iso": "2026-03-09 17:27:07(UTC+08:00)"
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089179,
+              "field_title": "补充录音",
+              "field_desc": "",
+              "field_type": "audio",
+              "field_short_name": "",
+              "group_id": 72331175133187,
+              "field_value": [
+                {
+                  "url": "https://example.com/assets/audio-demo-001.mp3",
+                  "size": null,
+                  "duration": 3.12,
+                  "translated_text": null,
+                  "abstract_text": null,
+                  "upload_time_iso": "2026-03-09 17:27:13(UTC+08:00)"
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089180,
+              "field_title": "补充文件",
+              "field_desc": "",
+              "field_type": "file",
+              "field_short_name": "",
+              "group_id": 72331175133187,
+              "field_value": [
+                {
+                  "url": "https://example.com/assets/file-demo-001.docx",
+                  "size": 435177,
+                  "file_name": "1月23日.docx",
+                  "upload_time_iso": "2026-03-09 17:27:23(UTC+08:00)"
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089181,
+              "field_title": "补充视频",
+              "field_desc": "",
+              "field_type": "video",
+              "field_short_name": "",
+              "group_id": 72331175133187,
+              "field_value": [
+                {
+                  "url": "https://example.com/assets/video-demo-001.mp4",
+                  "size": 199415,
+                  "duration": 3,
+                  "upload_time_iso": "2026-03-09 17:27:35(UTC+08:00)"
+                }
+              ],
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089160,
+          "group_title": "其他补充材料",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        },
+        {
+          "group_id": 72331175133188,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089182,
+              "field_title": "填表时请注意以下说明",
+              "field_desc": "",
+              "field_type": "description",
+              "field_short_name": "",
+              "group_id": 72331175133188,
+              "field_value": {
+                "description_html": "<p><span style=\"font-size: 14px;\">设备巡检示例说明：本文档中的返回示例已做脱敏处理，用于演示说明和结构校验。</span></p>"
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089183,
+              "field_title": "卖家身份证信息",
+              "field_desc": "请正面拍摄身份证，要求内容清晰完整，方便AI识别",
+              "field_type": "ocr_id_card",
+              "field_short_name": "",
+              "group_id": 72331175133188,
+              "field_value": {
+                "items": [
+                  {
+                    "item_id": 71399639089533,
+                    "item_title": "身份证号",
+                    "value": "4403**********3527",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089534,
+                    "item_title": "姓名",
+                    "value": "黄**",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089535,
+                    "item_title": "性别",
+                    "value": "女",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089536,
+                    "item_title": "民族",
+                    "value": "汉",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089537,
+                    "item_title": "出生日期",
+                    "value": "2018年05月18日",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089538,
+                    "item_title": "地址",
+                    "value": "示例省示例市示例区示例街道66号",
+                    "unit": "",
+                    "unit_enabled": false
+                  }
+                ],
+                "image": null
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089162,
+          "group_title": "操作说明",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        },
+        {
+          "group_id": 72331175133189,
+          "group_title": "",
+          "show_group_title": false,
+          "is_page_break_group": false,
+          "fields": [
+            {
+              "field_id": 71399639089184,
+              "field_title": "营业执照信息",
+              "field_desc": "请正面拍摄营业执照，要求内容清晰完整，方便AI识别",
+              "field_type": "ocr_business_license",
+              "field_short_name": "",
+              "group_id": 72331175133189,
+              "field_value": {
+                "items": [
+                  {
+                    "item_id": 71399639089549,
+                    "item_title": "统一社会信用代码",
+                    "value": "91350000MA0000000X",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089550,
+                    "item_title": "企业名称",
+                    "value": "示例企业（个体工商户）",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089551,
+                    "item_title": "类型",
+                    "value": "有限责任公司(台港澳法人独资)",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089552,
+                    "item_title": "营业场所/住所",
+                    "value": "示例省示例市示例区示例街道66号",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089553,
+                    "item_title": "法人/负责人",
+                    "value": "朱**",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089554,
+                    "item_title": "经营范围",
+                    "value": "水处理设备,环保产品及零部件,空气调节设备及其零部件、家用电器、燃气器具、电热水器具、太阳能设备、医疗器械的研究、批发、进出口、佣金代理(拍卖除外)并提供相关配套服务。【依法须经批准的项目,经相关部门批准后方可开展经营活动】",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089555,
+                    "item_title": "注册资本",
+                    "value": "人民币100万",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089556,
+                    "item_title": "营业期限",
+                    "value": "2019年08月28日至2049年08月27日",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089557,
+                    "item_title": "统一社会信用代码",
+                    "value": "91350000MA0000000X",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089558,
+                    "item_title": "格式化营业期限起始日期",
+                    "value": "2019年08月28日",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089559,
+                    "item_title": "格式化营业期限终止日期",
+                    "value": "2049年08月27日",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089560,
+                    "item_title": "组成形式",
+                    "value": "个人",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089561,
+                    "item_title": "发照日期",
+                    "value": "2019年08月28日",
+                    "unit": "",
+                    "unit_enabled": false
+                  },
+                  {
+                    "item_id": 71399639089562,
+                    "item_title": "证照标题",
+                    "value": "营业执照",
+                    "unit": "",
+                    "unit_enabled": false
+                  }
+                ],
+                "image": {
+                  "url": "https://example.com/assets/image-demo-005.jpg",
+                  "width": 1080,
+                  "size": 302036,
+                  "height": 1920,
+                  "upload_time_iso": "2026-03-09 17:28:47(UTC+08:00)"
+                }
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": true
+              }
+            },
+            {
+              "field_id": 71399639089185,
+              "field_title": "电表读数",
+              "field_desc": "请正面拍摄电表，要求内容清晰完整，方便AI识别",
+              "field_type": "ocr_electric_meter",
+              "field_short_name": "",
+              "group_id": 72331175133189,
+              "field_value": {
+                "items": [
+                  {
+                    "item_id": 71399639089571,
+                    "item_title": "度数",
+                    "value": "10890.1",
+                    "unit": "度",
+                    "unit_enabled": true
+                  }
+                ],
+                "image": {
+                  "url": "https://example.com/assets/image-demo-006.jpg",
+                  "width": 1080,
+                  "size": 316701,
+                  "height": 1920,
+                  "upload_time_iso": "2026-03-09 17:29:07(UTC+08:00)"
+                }
+              },
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            },
+            {
+              "field_id": 71399639089186,
+              "field_title": "产品编号",
+              "field_desc": "",
+              "field_type": "customer_number",
+              "field_short_name": "",
+              "group_id": 72331175133189,
+              "field_value": "PRD-0001",
+              "options": {
+                "is_result": false,
+                "is_highlight": false,
+                "is_hidden": false,
+                "is_masked": false
+              }
+            }
+          ]
+        },
+        {
+          "group_id": 71399639089164,
+          "group_title": "其他信息",
+          "show_group_title": true,
+          "is_page_break_group": true,
+          "fields": []
+        }
+      ],
+      "record_id": 10001,
+      "process_status": {
+        "enabled": true,
+        "text": "处理中",
+        "color": "#155EB7"
+      },
+      "project": {
+        "id": 40001,
+        "name": "示例园区",
+        "number": "P001"
+      },
+      "qrcode": {
+        "id": 50001,
+        "name": "示例点位A",
+        "type": 0,
+        "type_text": "普通二维码",
+        "template_id": 50010,
+        "qrcode_url": "https://example.com/qrcodes/qrcode-demo-001",
+        "number": "",
+        "category_id": 50020
+      },
+      "org": {
+        "id": 60001,
+        "name": "示例企业",
+        "code": "org_demo_code",
+        "logo_url": "https://example.com/assets/logo-demo.png"
+      },
+      "record_template": {
+        "id": 70001,
+        "name": "设备巡检示例",
+        "type": 0,
+        "type_text": "普通表单",
+        "number": "TPL-001"
+      },
+      "audit": {
+        "enabled": true,
+        "current_stage_id": 80001,
+        "current_stage_title": "组长审批",
+        "status": 0,
+        "status_text": "待审核",
+        "auditor_name": "李**"
+      },
+      "state_changes": [],
+      "record_number": "REC-001",
+      "record_code": "record_demo_code_001",
+      "record_url": "https://example.com/records/record-demo-001",
+      "submit_at": 1773056539,
+      "submit_at_iso": "2026-03-09 19:42:19(UTC+08:00)",
+      "submit_method": "扫一扫填写"
+    }
+  }
+}

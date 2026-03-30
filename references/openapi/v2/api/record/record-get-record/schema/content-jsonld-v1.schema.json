@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content-jsonld-v1.schema.json",
+  "title": "record/getRecord content schema (format=json-ld, v1)",
+  "description": "`record/getRecord` 在 `format=json-ld` 时 `data.data` 的结构定义。该结构基于 Schema.org 风格输出，保留主字段约束并允许扩展属性。",
+  "type": "object",
+  "required": [
+    "@context",
+    "@type",
+    "identifier",
+    "name",
+    "url",
+    "mainEntity"
+  ],
+  "properties": {
+    "@context": {
+      "type": "string"
+    },
+    "@type": {
+      "type": "string"
+    },
+    "identifier": {
+      "type": "string"
+    },
+    "alternateName": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "dateCreated": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "author": {
+      "type": "object"
+    },
+    "sourceOrganization": {
+      "type": "object"
+    },
+    "isBasedOn": {
+      "type": "object"
+    },
+    "isPartOf": {
+      "type": "object"
+    },
+    "additionalProperty": {
+      "type": "array"
+    },
+    "review": {
+      "type": "object"
+    },
+    "potentialAction": {
+      "type": "array"
+    },
+    "mainEntity": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

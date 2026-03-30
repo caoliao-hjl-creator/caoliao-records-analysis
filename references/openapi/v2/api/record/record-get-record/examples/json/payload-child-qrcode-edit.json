@@ -1,0 +1,298 @@
+{
+  "recorder": {
+    "auth_id": 20001,
+    "user_id": 30001,
+    "name": "张**"
+  },
+  "tpl_groups": [
+    {
+      "group_id": 36546780594177,
+      "group_title": "",
+      "show_group_title": false,
+      "is_page_break_group": false,
+      "fields": [
+        {
+          "field_id": 36546780594177,
+          "field_title": "修改内容",
+          "field_desc": "",
+          "field_type": "sub_qrcode_edit_diff",
+          "field_short_name": "",
+          "group_id": 36546780594177,
+          "field_value": [
+            {
+              "field_id": 71501254492164,
+              "field_title": "编号",
+              "field_type": "text",
+              "before_value": {
+                "text_content": "NO-1001",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "SUB-1001",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492165,
+              "field_title": "设备描述",
+              "field_type": "textarea",
+              "before_value": {
+                "text_content": "标准的灭火器",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "标准的灭火器，都是好的",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492166,
+              "field_title": "数量",
+              "field_type": "number",
+              "before_value": {
+                "text_content": "10",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "100",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492167,
+              "field_title": "生产日期",
+              "field_type": "date",
+              "before_value": {
+                "text_content": "2026-02-28",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "2026-05-28 00:00",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492168,
+              "field_title": "当前状态",
+              "field_type": "radio",
+              "before_value": {
+                "text_content": "正常",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "异常",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492169,
+              "field_title": "包含附件",
+              "field_type": "checkbox",
+              "before_value": {
+                "text_content": "喷嘴,水管,其他(螺丝)",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "喷嘴,其他(老虎钳)",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492170,
+              "field_title": "设备定位",
+              "field_type": "address",
+              "before_value": {
+                "text_content": "示例地点A",
+                "media_items": []
+              },
+              "after_value": {
+                "text_content": "示例地点A",
+                "media_items": []
+              }
+            },
+            {
+              "field_id": 71501254492171,
+              "field_title": "现场照片",
+              "field_type": "image",
+              "before_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/image-demo-007.jpg",
+                    "size": 141122,
+                    "width": 1080,
+                    "height": 1851
+                  }
+                ]
+              },
+              "after_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/image-demo-008.jpg",
+                    "size": 57778,
+                    "width": 640,
+                    "height": 854
+                  }
+                ]
+              }
+            },
+            {
+              "field_id": 71501254492172,
+              "field_title": "说明文件",
+              "field_type": "file",
+              "before_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/file-demo-002.xlsx",
+                    "size": 5280,
+                    "file_name": "办公室巡查_D542_二维码统计.xlsx"
+                  }
+                ]
+              },
+              "after_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/file-demo-003.pdf",
+                    "size": 2179410,
+                    "file_name": "第七单元练练吧.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "field_id": 71501254492173,
+              "field_title": "操作指南",
+              "field_type": "audio",
+              "before_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/audio-demo-002.mp3",
+                    "size": null,
+                    "duration": 291.96,
+                    "translated_text": null,
+                    "abstract_text": null
+                  }
+                ]
+              },
+              "after_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/audio-demo-003.mp3",
+                    "size": null,
+                    "duration": 4.04,
+                    "translated_text": null,
+                    "abstract_text": null
+                  }
+                ]
+              }
+            },
+            {
+              "field_id": 71501254492174,
+              "field_title": "操作视频",
+              "field_type": "video",
+              "before_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/video-demo-002.mp4",
+                    "size": 224532,
+                    "duration": 5.44
+                  }
+                ]
+              },
+              "after_value": {
+                "text_content": "",
+                "media_items": [
+                  {
+                    "url": "https://example.com/assets/video-demo-003.mp4",
+                    "size": 217204,
+                    "duration": 3
+                  }
+                ]
+              }
+            }
+          ],
+          "options": {
+            "is_result": false,
+            "is_highlight": false,
+            "is_hidden": false,
+            "is_masked": false
+          }
+        },
+        {
+          "field_id": 36546780594178,
+          "field_title": "操作地点",
+          "field_desc": "",
+          "field_type": "address",
+          "field_short_name": "",
+          "group_id": 36546780594177,
+          "field_value": {
+            "address": "示例省示例市示例区示例路100号",
+            "lat": 30.123456,
+            "lng": 120.123456
+          },
+          "options": {
+            "is_result": false,
+            "is_highlight": false,
+            "is_hidden": false,
+            "is_masked": false
+          }
+        }
+      ]
+    }
+  ],
+  "record_id": 10002,
+  "process_status": {
+    "enabled": false,
+    "text": null,
+    "color": null
+  },
+  "project": {
+    "id": 40001,
+    "name": "示例园区",
+    "number": "P001"
+  },
+  "qrcode": {
+    "id": 50002,
+    "name": "示例子码A",
+    "type": 3,
+    "type_text": "批量模板子码",
+    "template_id": 50011,
+    "qrcode_url": "https://example.com/qrcodes/qrcode-demo-002",
+    "number": "",
+    "category_id": 50021
+  },
+  "org": {
+    "id": 60001,
+    "name": "示例企业",
+    "code": "org_demo_code",
+    "logo_url": "https://example.com/assets/logo-demo.png"
+  },
+  "record_template": {
+    "id": 70002,
+    "name": "子码编辑记录示例",
+    "type": 13,
+    "type_text": "子码编辑记录系统表单",
+    "number": "TPL-EDIT-001"
+  },
+  "audit": {
+    "enabled": false,
+    "current_stage_id": null,
+    "current_stage_title": null,
+    "status": null,
+    "status_text": null,
+    "auditor_name": null
+  },
+  "state_changes": [],
+  "record_number": "REC-002",
+  "record_code": "record_demo_code_002",
+  "record_url": "https://example.com/records/record-demo-002",
+  "submit_at": 1772256468,
+  "submit_at_iso": "2026-02-28 13:27:48(UTC+08:00)",
+  "submit_method": "扫一扫填写"
+}

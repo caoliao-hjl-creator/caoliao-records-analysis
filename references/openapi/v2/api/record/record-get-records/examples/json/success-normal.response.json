@@ -1,0 +1,365 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "list": [
+      {
+        "recorder": {
+          "auth_id": 16559,
+          "user_id": 831988,
+          "name": "黄**"
+        },
+        "tpl_groups": [
+          {
+            "group_id": 27178,
+            "group_title": "",
+            "show_group_title": false,
+            "is_page_break_group": false,
+            "fields": [
+              {
+                "field_id": 153984,
+                "field_title": "AI智能填表图片",
+                "field_desc": "",
+                "field_type": "image",
+                "field_short_name": "",
+                "group_id": 27178,
+                "field_value": [
+                  {
+                    "url": "https://ncstatic.clewm.net/rsrc/2025/0925/19/fe474790efe64514897bbca9f693be91.jpg",
+                    "size": 365730,
+                    "width": 1080,
+                    "height": 1920,
+                    "upload_time_iso": "2025-11-14 14:44:20(UTC+08:00)"
+                  },
+                  {
+                    "url": "https://ncstatic.clewm.net/rsrc/2025/0925/19/fe474790efe64514897bbca9f693be91.jpg",
+                    "size": 353866,
+                    "width": 1080,
+                    "height": 1920,
+                    "upload_time_iso": "2025-11-14 14:44:21(UTC+08:00)"
+                  },
+                  {
+                    "url": "https://ncstatic.clewm.net/rsrc/2025/0925/19/fe474790efe64514897bbca9f693be91.jpg",
+                    "size": 264068,
+                    "width": 1080,
+                    "height": 1920,
+                    "upload_time_iso": "2025-11-14 14:44:23(UTC+08:00)"
+                  }
+                ],
+                "options": {
+                  "is_result": false,
+                  "is_highlight": true,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              },
+              {
+                "field_id": 153729,
+                "field_title": "配置检查",
+                "field_desc": "根据以下要求进行检查，符合点击勾，不符合点击叉",
+                "field_type": "checklist",
+                "field_short_name": "",
+                "group_id": 27178,
+                "field_value": [
+                  {
+                    "item_id": 1043549,
+                    "item_title": "灭火器放置位置正确",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043550,
+                    "item_title": "摆放环境干燥、清洁",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043551,
+                    "item_title": "固定装置（如器材箱、挂钩、托架等）牢固",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043552,
+                    "item_title": "铭牌朝外，器头向上",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043553,
+                    "item_title": "周围无障碍物、遮挡、栓系",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  }
+                ],
+                "options": {
+                  "is_result": false,
+                  "is_highlight": true,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              },
+              {
+                "field_id": 153730,
+                "field_title": "外观检查",
+                "field_desc": "根据以下要求进行检查，符合点击勾，不符合点击叉",
+                "field_type": "checklist",
+                "field_short_name": "",
+                "group_id": 27178,
+                "field_value": [
+                  {
+                    "item_id": 1043566,
+                    "item_title": "灭火器铭牌清晰，无残缺",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043567,
+                    "item_title": "铭牌上标志及操作说明齐全",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043568,
+                    "item_title": "铅封、销闩等保险装置未损坏或遗失",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043569,
+                    "item_title": "筒体无明显损伤（磕伤、划伤）、缺陷、锈蚀（特别是筒底和焊缝）、泄漏",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043570,
+                    "item_title": "喷射软管完好、无明显龟裂，喷嘴不堵塞",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043571,
+                    "item_title": "零部件齐全，无松动、脱落或损伤现象",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043572,
+                    "item_title": "灭火器未被开启、喷射过",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  },
+                  {
+                    "item_id": 1043573,
+                    "item_title": "压力表指示在绿区范围内",
+                    "value": {
+                      "option_id": 0,
+                      "option_text": "",
+                      "description": "",
+                      "images": []
+                    }
+                  }
+                ],
+                "options": {
+                  "is_result": false,
+                  "is_highlight": true,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              },
+              {
+                "field_id": 153731,
+                "field_title": "检查结果",
+                "field_desc": "",
+                "field_type": "radio",
+                "field_short_name": "",
+                "group_id": 27178,
+                "field_value": {
+                  "option_text": "",
+                  "option_id": null
+                },
+                "options": {
+                  "is_result": false,
+                  "is_highlight": true,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              }
+            ]
+          },
+          {
+            "group_id": 27179,
+            "group_title": "巡检人员信息",
+            "show_group_title": true,
+            "is_page_break_group": false,
+            "fields": [
+              {
+                "field_id": 153732,
+                "field_title": "姓名",
+                "field_desc": "",
+                "field_type": "name",
+                "field_short_name": "",
+                "group_id": 27179,
+                "field_value": "黄**",
+                "options": {
+                  "is_result": false,
+                  "is_highlight": false,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              },
+              {
+                "field_id": 153733,
+                "field_title": "手机号",
+                "field_desc": "",
+                "field_type": "tel",
+                "field_short_name": "",
+                "group_id": 27179,
+                "field_value": "136****9379",
+                "options": {
+                  "is_result": false,
+                  "is_highlight": false,
+                  "is_hidden": false,
+                  "is_masked": true
+                }
+              },
+              {
+                "field_id": 153734,
+                "field_title": "定位",
+                "field_desc": "",
+                "field_type": "address",
+                "field_short_name": "",
+                "group_id": 27179,
+                "field_value": {
+                  "address": null,
+                  "lat": null,
+                  "lng": null
+                },
+                "options": {
+                  "is_result": false,
+                  "is_highlight": false,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              },
+              {
+                "field_id": 153837,
+                "field_title": "压力表的当前压力说明",
+                "field_desc": "",
+                "field_type": "textarea",
+                "field_short_name": "",
+                "group_id": 27179,
+                "field_value": null,
+                "options": {
+                  "is_result": false,
+                  "is_highlight": false,
+                  "is_hidden": false,
+                  "is_masked": false
+                }
+              }
+            ]
+          }
+        ],
+        "process_status": {
+          "enabled": false,
+          "text": null,
+          "color": null
+        },
+        "project": {
+          "id": 329,
+          "name": "演示会内容",
+          "number": "F2"
+        },
+        "qrcode": {
+          "id": 4698286,
+          "name": "灭火器巡检",
+          "type": 0,
+          "type_text": "普通二维码",
+          "template_id": 187770,
+          "qrcode_url": "https://qr46.cn/o4dilp/q0og7BW",
+          "number": "",
+          "category_id": 46275212
+        },
+        "org": {
+          "id": 94884306,
+          "name": "南京噗噗网络科技有限公司765",
+          "code": "o4dilp",
+          "logo_url": "https://ncstatic.clewm.net/rsrc/2024/0712/15/227e58bc41e9cf992181b4704335c60a.png"
+        },
+        "record_template": {
+          "id": 25732,
+          "name": "灭火器巡检",
+          "type": 0,
+          "type_text": "普通表单",
+          "number": "D510"
+        },
+        "audit": {
+          "enabled": false,
+          "current_stage_id": null,
+          "current_stage_title": null,
+          "status": null,
+          "status_text": null,
+          "auditor_name": null
+        },
+        "state_changes": [],
+        "record_id": 1039879,
+        "record_number": "L10610",
+        "record_code": "ru6gdTee",
+        "record_url": "https://qr46.cn/o4dilp/q0og7BW",
+        "submit_at": 1763102668,
+        "submit_at_iso": "2025-11-14 14:44:28(UTC+08:00)",
+        "submit_method": "微信其他入口填写"
+      }
+    ],
+    "next_page_token": "CAESKAoVChMKD3JlY29yZF9hZGRfdGltZRABCg8KDQoJcmVjb3JkX2lkEAEYASKDAQoJAGDTT2gAAAAACgkAJ0UPAAAAAAAKawNmAAAAMVMzNDM5MzAzODM4MzU2MzYxNjMzMDM0NjIzNDMxMzI2MjY2MzEzNTMwMzgzNjMzNjEzNjM2NjE2MTM0NjE2MjMwLkw4MDAwMDAwMDA1YTdkMWQyLkw4MDAwMDAwMDAwMGY0NTI3",
+    "total": 36
+  }
+}
